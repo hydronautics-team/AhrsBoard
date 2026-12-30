@@ -1,0 +1,11 @@
+Added Component: Designator=VD3(SP721)
+Add component (AddParameter): Name = "Part Number"; Value = "SP721"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "В"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Автор"; Value = "FedorPOU"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=TX Pin=VD3-1
+Added Pin To Net: NetName=RX Pin=VD3-2
+Added Pin To Net: NetName=GND Pin=VD3-4
+Added Pin To Net: NetName=CAN_P Pin=VD3-5
+Added Pin To Net: NetName=CAN_N Pin=VD3-6
+Added Pin To Net: NetName=+3.3V_OUT Pin=VD3-8
+Added Member To Class: ClassName=Sheet1 Member=Component VD3 SP721

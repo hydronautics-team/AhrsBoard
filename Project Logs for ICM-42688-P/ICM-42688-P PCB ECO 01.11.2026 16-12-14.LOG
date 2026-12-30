@@ -1,0 +1,603 @@
+Added Component: Designator=C1(1210C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "10000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Library Path2"; Value = "Schematic\Capacitor.SchLib"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_10u_10_35V_X7R_1210C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "35"; VariantName = "[No Variations]"
+Added Component: Designator=C2(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_0,1u_10_50V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=C3(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "22"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_22n_10_50V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22 ם"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=C4(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Library Path2"; Value = "Schematic\Capacitor.SchLib"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_0,1u_10_50V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=C5(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "0,1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Library Path2"; Value = "Schematic\Capacitor.SchLib"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_100p_10_50V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "100 ן"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found 0603C
+Added Component: Designator=C7(1210C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "22000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Library Path2"; Value = "Schematic\Capacitor.SchLib"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_22u_10_25V_X7R_1210C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "25"; VariantName = "[No Variations]"
+Added Component: Designator=C8(1210C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "22000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Library Path2"; Value = "Schematic\Capacitor.SchLib"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_22u_10_25V_X7R_1210C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "25"; VariantName = "[No Variations]"
+Added Component: Designator=C9(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "1000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_1u_10_25V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "1 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "25"; VariantName = "[No Variations]"
+Added Component: Designator=C10(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_0,1u_10_50V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=C11(0402C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_0,1u_10_16V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "16"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ְגעמנ"; Value = "rreali"; VariantName = "[No Variations]"
+Added Component: Designator=C12(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_0,1u_10_50V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=C13(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "12"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_12n_10_50V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "12 ם"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=C14(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_0,1u_10_50V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=C15(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_0,1u_10_50V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=C16(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_0,1u_10_50V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=C17(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "12"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_12n_10_50V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "12 ם"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=C18(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_0,1u_10_50V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=C19(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_0,1u_10_50V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=C20(1206C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "4700"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_4,7u_10_50V_X7R_1206C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "4,7 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=C21(1206C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "2200"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_2,2u_10_50V_X7R_1206C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "2,2 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=C22(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "100"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_0,1u_10_50V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "0,1 לך"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=C23(0603C)
+Add component (AddParameter): Name = "Capacity (nF)"; Value = "10"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X7R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufactore"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Notice"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "Capacitor_10n_10_50V_X7R_0603C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Rate"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Shop"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "10 ם"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "50"; VariantName = "[No Variations]"
+Added Component: Designator=D1(SOT223)
+Add component (AddParameter): Name = "Part Number"; Value = "LD1117S33CTR"; VariantName = "[No Variations]"
+Added Component: Designator=DA1(TSOT26)
+Add component (AddParameter): Name = "Part Number"; Value = "AP63200"; VariantName = "[No Variations]"
+Added Component: Designator=DA2(ICM-42688-P)
+Add component (AddParameter): Name = "Part Number"; Value = "ICM-42688-P"; VariantName = "[No Variations]"
+Added Component: Designator=DD1(SOT23-8)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://static.chipdip.ru/lib/876/DOC015876362.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "MAX3051EKA+T"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ְגעמנ"; Value = "glebmih"; VariantName = "[No Variations]"
+Added Component: Designator=DD2(LQFP100)
+Add component (AddParameter): Name = "Part Number"; Value = "STM32F407VGT6"; VariantName = "[No Variations]"
+Added Component: Designator=F1(01543.15DR)
+Add component (AddParameter): Name = "Case"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Datasheet"; Value = "https://static.chipdip.ru/lib/754/DOC031754012.pdf"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "01543.15DR"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "3,15"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ְגעמנ"; Value = "FedorPOU"; VariantName = "[No Variations]"
+Added Component: Designator=HL1(0603D_green)
+Add component (AddParameter): Name = "Part Number"; Value = "LED 0603 GREEN"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "ַוכ¸םûי"; VariantName = "[No Variations]"
+Added Component: Designator=HL2(0603D_yellow)
+Add component (AddParameter): Name = "Part Number"; Value = "LED 0603 YELLOW"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "{ײגוע}"; VariantName = "[No Variations]"
+Added Component: Designator=L1(SP43)
+Add component (AddParameter): Name = "Current (A)"; Value = "1,3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Inductance (?H)"; Value = "15"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "SP43-150K"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "15 לך"; VariantName = "[No Variations]"
+Add Component: Footprint Not Found 0603R
+Add Component: Footprint Not Found 0603R
+Add Component: Footprint Not Found 0603R
+Add Component: Footprint Not Found 0603R
+Add Component: Footprint Not Found 0603R
+Add Component: Footprint Not Found 0603R
+Add Component: Footprint Not Found 0603R
+Add Component: Footprint Not Found 0603R
+Add Component: Footprint Not Found 0603R
+Added Component: Designator=S1(TSS-TD-19XA-XTR)
+Add component (AddParameter): Name = "Part Number"; Value = "TSS-TD-19XA-XTR"; VariantName = "[No Variations]"
+Added Component: Designator=VD1(SMB)
+Add component (AddParameter): Name = "Part Number"; Value = "SMBJ26CA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power (W)"; Value = "600"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "26 ֲ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "26"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ְגעמנ"; Value = "FedorPOU"; VariantName = "[No Variations]"
+Added Component: Designator=VD2(SOD-323)
+Add component (AddParameter): Name = "Accuracy"; Value = "0,05"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Current"; Value = "5 לְ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "BZX384-C12"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Power (W)"; Value = "0.3"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "12 ֲ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage (V)"; Value = "12"; VariantName = "[No Variations]"
+Added Component: Designator=VD3(SP721)
+Added Component: Designator=VT1(SOP8)
+Add component (AddParameter): Name = "Part Number"; Value = "UMW AO4485"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ְגעמנ"; Value = "FedorPOU"; VariantName = "[No Variations]"
+Added Component: Designator=VT2(SOP8)
+Add component (AddParameter): Name = "Part Number"; Value = "UMW AO4485"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ְגעמנ"; Value = "FedorPOU"; VariantName = "[No Variations]"
+Added Component: Designator=XP1(PLS4-90)
+Add component (AddParameter): Name = "Part Number"; Value = "PLS4-90"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "System"; Value = "Connector"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value1"; Value = "3.3V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value2"; Value = "SWDIO"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value3"; Value = "SWCLK"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value4"; Value = "GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ְגעמנ"; Value = "FedorPOU"; VariantName = "[No Variations]"
+Added Component: Designator=XS1(PCIexpress_x4_full)
+Add component (AddParameter): Name = "Part Number"; Value = "PCI-E(4X)"; VariantName = "[No Variations]"
+Added Component: Designator=ZQ1(QSMD3.2x2.5)
+Add component (AddParameter): Name = "Part Number"; Value = "XTAL_GND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "8 ֳּצ"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=C1-1
+Added Pin To Net: NetName=VCC_LMR Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-1
+Added Pin To Net: NetName=+5V_OUT Pin=C2-2
+Added Pin To Net: NetName=NetC3_1 Pin=C3-1
+Added Pin To Net: NetName=VCC_LMR Pin=C3-2
+Added Pin To Net: NetName=BST Pin=C4-1
+Added Pin To Net: NetName=SW Pin=C4-2
+Added Pin To Net: NetName=FB Pin=C5-1
+Added Pin To Net: NetName=+5V_OUT Pin=C5-2
+Add Pin To Net: Unknown Pin: Pin C6-1
+Add Pin To Net: Unknown Pin: Pin C6-2
+Added Pin To Net: NetName=GND Pin=C7-1
+Added Pin To Net: NetName=+5V_OUT Pin=C7-2
+Added Pin To Net: NetName=GND Pin=C8-1
+Added Pin To Net: NetName=+5V_OUT Pin=C8-2
+Added Pin To Net: NetName=GND Pin=C9-1
+Added Pin To Net: NetName=+3.3V_OUT Pin=C9-2
+Added Pin To Net: NetName=GND Pin=C10-1
+Added Pin To Net: NetName=+3.3V_OUT Pin=C10-2
+Added Pin To Net: NetName=GND Pin=C11-1
+Added Pin To Net: NetName=RST Pin=C11-2
+Added Pin To Net: NetName=GND Pin=C12-1
+Added Pin To Net: NetName=+3.3V_OUT Pin=C12-2
+Added Pin To Net: NetName=GND Pin=C13-1
+Added Pin To Net: NetName=NetC13_2 Pin=C13-2
+Added Pin To Net: NetName=GND Pin=C14-1
+Added Pin To Net: NetName=+3.3V_OUT Pin=C14-2
+Added Pin To Net: NetName=GND Pin=C15-1
+Added Pin To Net: NetName=+3.3V_OUT Pin=C15-2
+Added Pin To Net: NetName=GND Pin=C16-1
+Added Pin To Net: NetName=+3.3V_OUT Pin=C16-2
+Added Pin To Net: NetName=GND Pin=C17-1
+Added Pin To Net: NetName=NetC17_2 Pin=C17-2
+Added Pin To Net: NetName=GND Pin=C18-1
+Added Pin To Net: NetName=+3.3V_OUT Pin=C18-2
+Added Pin To Net: NetName=GND Pin=C19-1
+Added Pin To Net: NetName=+3.3V_OUT Pin=C19-2
+Added Pin To Net: NetName=GND Pin=C20-1
+Added Pin To Net: NetName=+3.3V_OUT Pin=C20-2
+Added Pin To Net: NetName=GND Pin=C21-1
+Added Pin To Net: NetName=+3.3V_OUT Pin=C21-2
+Added Pin To Net: NetName=GND Pin=C22-1
+Added Pin To Net: NetName=+3.3V_OUT Pin=C22-2
+Added Pin To Net: NetName=GND Pin=C23-1
+Added Pin To Net: NetName=+3.3V_OUT Pin=C23-2
+Added Pin To Net: NetName=GND Pin=D1-1
+Added Pin To Net: NetName=+3.3V_OUT Pin=D1-2
+Added Pin To Net: NetName=+3.3V_OUT Pin=D1-2
+Added Pin To Net: NetName=+5V_OUT Pin=D1-3
+Added Pin To Net: NetName=FB Pin=DA1-1
+Added Pin To Net: NetName=VCC_LMR Pin=DA1-2
+Added Pin To Net: NetName=VCC_LMR Pin=DA1-3
+Added Pin To Net: NetName=GND Pin=DA1-4
+Added Pin To Net: NetName=SW Pin=DA1-5
+Added Pin To Net: NetName=BST Pin=DA1-6
+Added Pin To Net: NetName=ad0 Pin=DA2-1
+Added Pin To Net: NetName=GND Pin=DA2-2
+Added Pin To Net: NetName=GND Pin=DA2-3
+Added Pin To Net: NetName=int1 Pin=DA2-4
+Added Pin To Net: NetName=+3.3V_OUT Pin=DA2-5
+Added Pin To Net: NetName=GND Pin=DA2-6
+Added Pin To Net: NetName=GND Pin=DA2-7
+Added Pin To Net: NetName=+3.3V_OUT Pin=DA2-8
+Added Pin To Net: NetName=NC Pin=DA2-9
+Added Pin To Net: NetName=GND Pin=DA2-10
+Added Pin To Net: NetName=GND Pin=DA2-11
+Added Pin To Net: NetName=cs Pin=DA2-12
+Added Pin To Net: NetName=scl Pin=DA2-13
+Added Pin To Net: NetName=sda Pin=DA2-14
+Added Pin To Net: NetName=TX Pin=DD1-1
+Added Pin To Net: NetName=GND Pin=DD1-2
+Added Pin To Net: NetName=+3.3V_OUT Pin=DD1-3
+Added Pin To Net: NetName=RX Pin=DD1-4
+Added Pin To Net: NetName=GND Pin=DD1-5
+Added Pin To Net: NetName=CAN_N Pin=DD1-6
+Added Pin To Net: NetName=CAN_P Pin=DD1-7
+Added Pin To Net: NetName=GND Pin=DD1-8
+Added Pin To Net: NetName=+3.3V_OUT Pin=DD2-6
+Added Pin To Net: NetName=GND Pin=DD2-10
+Added Pin To Net: NetName=+3.3V_OUT Pin=DD2-11
+Added Pin To Net: NetName=NetC17_2 Pin=DD2-12
+Added Pin To Net: NetName=NetC13_2 Pin=DD2-13
+Added Pin To Net: NetName=RST Pin=DD2-14
+Added Pin To Net: NetName=+3.3V_OUT Pin=DD2-19
+Added Pin To Net: NetName=GND Pin=DD2-20
+Added Pin To Net: NetName=+3.3V_OUT Pin=DD2-21
+Added Pin To Net: NetName=+3.3V_OUT Pin=DD2-22
+Added Pin To Net: NetName=GND Pin=DD2-27
+Added Pin To Net: NetName=+3.3V_OUT Pin=DD2-28
+Added Pin To Net: NetName=+3.3V_OUT Pin=DD2-50
+Added Pin To Net: NetName=cs Pin=DD2-51
+Added Pin To Net: NetName=scl Pin=DD2-52
+Added Pin To Net: NetName=ad0 Pin=DD2-53
+Added Pin To Net: NetName=sda Pin=DD2-54
+Added Pin To Net: NetName=int1 Pin=DD2-55
+Added Pin To Net: NetName=NC Pin=DD2-61
+Added Pin To Net: NetName=SWDIO Pin=DD2-72
+Added Pin To Net: NetName=GND Pin=DD2-74
+Added Pin To Net: NetName=+3.3V_OUT Pin=DD2-75
+Added Pin To Net: NetName=SWCLK Pin=DD2-76
+Added Pin To Net: NetName=NetDD2_81 Pin=DD2-81
+Added Pin To Net: NetName=RX Pin=DD2-95
+Added Pin To Net: NetName=TX Pin=DD2-96
+Added Pin To Net: NetName=GND Pin=DD2-99
+Added Pin To Net: NetName=+3.3V_OUT Pin=DD2-100
+Added Pin To Net: NetName=NetF1_1 Pin=F1-1
+Added Pin To Net: NetName=NetF1_2 Pin=F1-2
+Added Pin To Net: NetName=NetHL1_1 Pin=HL1-1
+Added Pin To Net: NetName=GND Pin=HL1-2
+Added Pin To Net: NetName=NetHL2_1 Pin=HL2-1
+Added Pin To Net: NetName=GND Pin=HL2-2
+Added Pin To Net: NetName=SW Pin=L1-1
+Added Pin To Net: NetName=+5V_OUT Pin=L1-2
+Add Pin To Net: Unknown Pin: Pin R1-1
+Add Pin To Net: Unknown Pin: Pin R1-2
+Add Pin To Net: Unknown Pin: Pin R2-1
+Add Pin To Net: Unknown Pin: Pin R2-2
+Add Pin To Net: Unknown Pin: Pin R3-1
+Add Pin To Net: Unknown Pin: Pin R3-2
+Add Pin To Net: Unknown Pin: Pin R4-1
+Add Pin To Net: Unknown Pin: Pin R4-2
+Add Pin To Net: Unknown Pin: Pin R5-1
+Add Pin To Net: Unknown Pin: Pin R5-2
+Add Pin To Net: Unknown Pin: Pin R6-1
+Add Pin To Net: Unknown Pin: Pin R6-2
+Add Pin To Net: Unknown Pin: Pin R7-1
+Add Pin To Net: Unknown Pin: Pin R7-2
+Add Pin To Net: Unknown Pin: Pin R8-1
+Add Pin To Net: Unknown Pin: Pin R8-2
+Add Pin To Net: Unknown Pin: Pin R9-1
+Add Pin To Net: Unknown Pin: Pin R9-2
+Added Pin To Net: NetName=RST Pin=S1-1
+Added Pin To Net: NetName=GND Pin=S1-2
+Added Pin To Net: NetName=GND Pin=VD1-1
+Added Pin To Net: NetName=NetF1_2 Pin=VD1-2
+Added Pin To Net: NetName=NetC3_1 Pin=VD2-1
+Added Pin To Net: NetName=VCC_LMR Pin=VD2-2
+Add Pin To Net: Unknown Pin: Pin VD3-1
+Add Pin To Net: Unknown Pin: Pin VD3-2
+Add Pin To Net: Unknown Pin: Pin VD3-4
+Add Pin To Net: Unknown Pin: Pin VD3-5
+Add Pin To Net: Unknown Pin: Pin VD3-6
+Add Pin To Net: Unknown Pin: Pin VD3-8
+Added Pin To Net: NetName=VCC_LMR Pin=VT1-1
+Added Pin To Net: NetName=VCC_LMR Pin=VT1-2
+Added Pin To Net: NetName=VCC_LMR Pin=VT1-3
+Added Pin To Net: NetName=NetC3_1 Pin=VT1-4
+Added Pin To Net: NetName=NetF1_2 Pin=VT1-5
+Added Pin To Net: NetName=NetF1_2 Pin=VT1-6
+Added Pin To Net: NetName=NetF1_2 Pin=VT1-7
+Added Pin To Net: NetName=NetF1_2 Pin=VT1-8
+Added Pin To Net: NetName=+3.3V_OUT Pin=VT2-1
+Added Pin To Net: NetName=+3.3V_OUT Pin=VT2-2
+Added Pin To Net: NetName=+3.3V_OUT Pin=VT2-3
+Added Pin To Net: NetName=NetR9_1 Pin=VT2-4
+Added Pin To Net: NetName=NetVT2_5 Pin=VT2-5
+Added Pin To Net: NetName=NetVT2_5 Pin=VT2-6
+Added Pin To Net: NetName=NetVT2_5 Pin=VT2-7
+Added Pin To Net: NetName=NetVT2_5 Pin=VT2-8
+Added Pin To Net: NetName=NetVT2_5 Pin=XP1-1
+Added Pin To Net: NetName=SWDIO Pin=XP1-2
+Added Pin To Net: NetName=SWCLK Pin=XP1-3
+Added Pin To Net: NetName=GND Pin=XP1-4
+Added Pin To Net: NetName=NetF1_1 Pin=XS1-A2
+Added Pin To Net: NetName=NetF1_1 Pin=XS1-A3
+Added Pin To Net: NetName=GND Pin=XS1-A15
+Added Pin To Net: NetName=GND Pin=XS1-A20
+Added Pin To Net: NetName=GND Pin=XS1-A23
+Added Pin To Net: NetName=GND Pin=XS1-A24
+Added Pin To Net: NetName=GND Pin=XS1-A27
+Added Pin To Net: NetName=GND Pin=XS1-A28
+Added Pin To Net: NetName=GND Pin=XS1-A31
+Added Pin To Net: NetName=NetXS1_B1 Pin=XS1-B1
+Added Pin To Net: NetName=NetXS1_B1 Pin=XS1-B2
+Added Pin To Net: NetName=NetXS1_B1 Pin=XS1-B3
+Added Pin To Net: NetName=GND Pin=XS1-B4
+Added Pin To Net: NetName=CAN_P Pin=XS1-B5
+Added Pin To Net: NetName=CAN_N Pin=XS1-B6
+Added Pin To Net: NetName=GND Pin=XS1-B7
+Added Pin To Net: NetName=GND Pin=XS1-B13
+Added Pin To Net: NetName=GND Pin=XS1-B16
+Added Pin To Net: NetName=GND Pin=XS1-B18
+Added Pin To Net: NetName=NetC13_2 Pin=ZQ1-1
+Added Pin To Net: NetName=NetC17_2 Pin=ZQ1-2
+Added Pin To Net: NetName=GND Pin=ZQ1-3
+Added Pin To Net: NetName=GND Pin=ZQ1-3
+Added Member To Class: ClassName=Sheet1 Member=Component C1 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C2 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C3 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C4 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C5 Capacitor
+Add Class Member: Failed to add class member : Component C6 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C7 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C8 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C9 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C10 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C11 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C12 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C13 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C14 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C15 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C16 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C17 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C18 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C19 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C20 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C21 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C22 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component C23 Capacitor
+Added Member To Class: ClassName=Sheet1 Member=Component D1 LD1117S33CTR
+Added Member To Class: ClassName=Sheet1 Member=Component DA1 AP63200
+Added Member To Class: ClassName=Sheet1 Member=Component DA2 ICM-42688-P
+Added Member To Class: ClassName=Sheet1 Member=Component DD1 MAX3051EKA+T
+Added Member To Class: ClassName=Sheet1 Member=Component DD2 STM32F407VGT6
+Added Member To Class: ClassName=Sheet1 Member=Component F1 01543.15DR
+Added Member To Class: ClassName=Sheet1 Member=Component HL1 LED 0603 GREEN
+Added Member To Class: ClassName=Sheet1 Member=Component HL2 LED 0603 YELLOW
+Added Member To Class: ClassName=Sheet1 Member=Component L1 SP43-150K
+Add Class Member: Failed to add class member : Component R1 Resistor
+Add Class Member: Failed to add class member : Component R2 Resistor
+Add Class Member: Failed to add class member : Component R3 Resistor
+Add Class Member: Failed to add class member : Component R4 Resistor
+Add Class Member: Failed to add class member : Component R5 Resistor
+Add Class Member: Failed to add class member : Component R6 Resistor
+Add Class Member: Failed to add class member : Component R7 Resistor
+Add Class Member: Failed to add class member : Component R8 Resistor
+Add Class Member: Failed to add class member : Component R9 Resistor
+Added Member To Class: ClassName=Sheet1 Member=Component S1 TSS-TD-19XA-XTR
+Added Member To Class: ClassName=Sheet1 Member=Component VD1 SMBJ26CA
+Added Member To Class: ClassName=Sheet1 Member=Component VD2 BZX384-C12
+Add Class Member: Failed to add class member : Component VD3 SP721
+Added Member To Class: ClassName=Sheet1 Member=Component VT1 UMW AO4485
+Added Member To Class: ClassName=Sheet1 Member=Component VT2 UMW AO4485
+Added Member To Class: ClassName=Sheet1 Member=Component XP1 PLS-4
+Added Member To Class: ClassName=Sheet1 Member=Component XS1 PCI-E(4X)
+Added Member To Class: ClassName=Sheet1 Member=Component ZQ1 XTAL_GND
