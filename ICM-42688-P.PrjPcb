@@ -1169,17 +1169,6 @@ NetClassAutoNamedHarnessEnabled=0
 NetClassManualEnabled=1
 NetClassSeparateForBusSections=0
 
-[Comparison Options]
-ComparisonOptions0=Kind=Net|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
-ComparisonOptions1=Kind=Net Class|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
-ComparisonOptions2=Kind=Component Class|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
-ComparisonOptions3=Kind=Rule|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
-ComparisonOptions4=Kind=Differential Pair|MinPercent=50|MinMatch=1|ShowMatch=0|UseName=0|InclAllRules=0
-ComparisonOptions5=Kind=Structure Class|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
-
-[SmartPDF]
-PageOptions=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
-
 [LibraryUpdateOptions]
 SelectedOnly=0
 UpdateVariants=1
@@ -1236,23 +1225,36 @@ Net27=NetName=NetC5_2|NetColor=$006E6EFF
 Net28=NetName=NetC6_2|NetColor=$006E6EFF
 Net29=NetName=NetDD2_29|NetColor=clYellow
 Net30=NetName=NetDD2_9|NetColor=$007B0030
-Net31=NetName=NetF1_2|NetColor=$006E6EFF
-Net32=NetName=NetFU?_1|NetColor=$006E6EFF
-Net33=NetName=NetFU?_2|NetColor=$006E6EFF
-Net34=NetName=NetHL1_1|NetColor=$006E6EFF
-Net35=NetName=NetHL2_1|NetColor=$00FF6E6E
-Net36=NetName=NetR2_2|NetColor=$00FF6E6E
-Net37=NetName=NetR9_1|NetColor=$007B0030
-Net38=NetName=NetVT2_2|NetColor=$006E6EFF
-Net39=NetName=NetVT2_5|NetColor=$006E6EFF
-Net40=NetName=RST|NetColor=$006E6EFF
-Net41=NetName=RX|NetColor=clYellow
-Net42=NetName=scl|NetColor=clYellow
-Net43=NetName=sda|NetColor=clYellow
-Net44=NetName=SWCLK|NetColor=$00FFE500
-Net45=NetName=SWDIO|NetColor=$00FFE500
-Net46=NetName=TX|NetColor=clYellow
-Net47=NetName=UART2_RX|NetColor=$006EFF6E
-Net48=NetName=UART2_TX|NetColor=$006EFF6E
-Net49=NetName=VCC_LMR|NetColor=$006E6EFF
+Net31=NetName=NetF1_1|NetColor=$006E6EFF
+Net32=NetName=NetF1_2|NetColor=$006E6EFF
+Net33=NetName=NetFU?_1|NetColor=$006E6EFF
+Net34=NetName=NetFU?_2|NetColor=$006E6EFF
+Net35=NetName=NetHL1_1|NetColor=$006E6EFF
+Net36=NetName=NetHL2_1|NetColor=$00FF6E6E
+Net37=NetName=NetR2_2|NetColor=$00FF6E6E
+Net38=NetName=NetR9_1|NetColor=$007B0030
+Net39=NetName=NetVT2_2|NetColor=$006E6EFF
+Net40=NetName=NetVT2_3|NetColor=$006E6EFF
+Net41=NetName=NetVT2_5|NetColor=$006E6EFF
+Net42=NetName=RST|NetColor=$006E6EFF
+Net43=NetName=RX|NetColor=clYellow
+Net44=NetName=scl|NetColor=clYellow
+Net45=NetName=sda|NetColor=clYellow
+Net46=NetName=SWCLK|NetColor=$00FFE500
+Net47=NetName=SWDIO|NetColor=$00FFE500
+Net48=NetName=TX|NetColor=clYellow
+Net49=NetName=UART2_RX|NetColor=$006EFF6E
+Net50=NetName=UART2_TX|NetColor=$006EFF6E
+Net51=NetName=VCC_LMR|NetColor=$006E6EFF
+
+[Comparison Options]
+ComparisonOptions0=Kind=Net|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
+ComparisonOptions1=Kind=Net Class|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
+ComparisonOptions2=Kind=Component Class|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
+ComparisonOptions3=Kind=Rule|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
+ComparisonOptions4=Kind=Differential Pair|MinPercent=50|MinMatch=1|ShowMatch=0|UseName=0|InclAllRules=0
+ComparisonOptions5=Kind=Structure Class|MinPercent=75|MinMatch=3|ShowMatch=0|UseName=-1|InclAllRules=0
+
+[SmartPDF]
+PageOptions=Record=PageOptions|CenterHorizontal=True|CenterVertical=True|PrintScale=1.00|XCorrection=1.00|YCorrection=1.00|PrintKind=1|BorderSize=5000000|LeftOffset=0|BottomOffset=0|Orientation=2|PaperLength=1000|PaperWidth=1000|Scale=100|PaperSource=7|PrintQuality=-3|MediaType=1|DitherType=10|PrintScaleMode=1|PaperKind=A4|PaperIndex=9
 
