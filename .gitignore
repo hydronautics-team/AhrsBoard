@@ -13,3 +13,7 @@ Status\ Report.txt
 
 # Local lock files
 .~lock.*
+
+# PDF reports and notes
+*.pdf
+*.PDF
