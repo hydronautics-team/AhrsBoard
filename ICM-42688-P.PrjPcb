@@ -1,4 +1,4 @@
-[Design]
+﻿[Design]
 Version=1.0
 HierarchyMode=0
 ChannelRoomNamingStyle=0
@@ -67,23 +67,6 @@ GenerateClassCluster=0
 DocumentUniqueId=FSTAMTAC
 
 [Document2]
-DocumentPath=..\Database\Database_Links1.DbLink
-AnnotationEnabled=1
-AnnotateStartValue=1
-AnnotationIndexControlEnabled=0
-AnnotateSuffix=
-AnnotateScope=All
-AnnotateOrder=-1
-DoLibraryUpdate=1
-DoDatabaseUpdate=1
-ClassGenCCAutoEnabled=1
-ClassGenCCAutoRoomEnabled=0
-ClassGenNCAutoScope=None
-DItemRevisionGUID=
-GenerateClassCluster=0
-DocumentUniqueId=
-
-[Document3]
 DocumentPath=ICM-42688-P.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
@@ -101,11 +84,11 @@ GenerateClassCluster=0
 DocumentUniqueId=DINANDCC
 
 [GeneratedDocument1]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\comp_+_top\components
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\comp_+_top\components
 DItemRevisionGUID=
 
 [GeneratedDocument2]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\eda\data
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\eda\data
 DItemRevisionGUID=
 
 [GeneratedDocument3]
@@ -113,107 +96,107 @@ DocumentPath=Project Outputs for ICM-42688-P\Design Rule Check - ICM-42688-P.htm
 DItemRevisionGUID=
 
 [GeneratedDocument4]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\b.cu\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\b.cu\features
 DItemRevisionGUID=
 
 [GeneratedDocument5]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\b.mask\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\b.mask\features
 DItemRevisionGUID=
 
 [GeneratedDocument6]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\b.paste\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\b.paste\features
 DItemRevisionGUID=
 
 [GeneratedDocument7]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\b.silks\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\b.silks\features
 DItemRevisionGUID=
 
 [GeneratedDocument8]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\comp_+_top\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\comp_+_top\features
 DItemRevisionGUID=
 
 [GeneratedDocument9]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\dielectric2\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\dielectric2\features
 DItemRevisionGUID=
 
 [GeneratedDocument10]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\dielectric3\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\dielectric3\features
 DItemRevisionGUID=
 
 [GeneratedDocument11]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\dielectric_1\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\dielectric_1\features
 DItemRevisionGUID=
 
 [GeneratedDocument12]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\drill_non-plated_b.cu-f.cu\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\drill_non-plated_b.cu-f.cu\features
 DItemRevisionGUID=
 
 [GeneratedDocument13]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\drill_plated_b.cu-f.cu\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\drill_plated_b.cu-f.cu\features
 DItemRevisionGUID=
 
 [GeneratedDocument14]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\f.cu\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\f.cu\features
 DItemRevisionGUID=
 
 [GeneratedDocument15]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\f.mask\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\f.mask\features
 DItemRevisionGUID=
 
 [GeneratedDocument16]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\f.paste\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\f.paste\features
 DItemRevisionGUID=
 
 [GeneratedDocument17]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\f.silks\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\f.silks\features
 DItemRevisionGUID=
 
 [GeneratedDocument18]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\in1.cu\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\in1.cu\features
 DItemRevisionGUID=
 
 [GeneratedDocument19]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\in2.cu\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\in2.cu\features
 DItemRevisionGUID=
 
 [GeneratedDocument20]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\rout\features
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\rout\features
 DItemRevisionGUID=
 
 [GeneratedDocument21]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\matrix\matrix
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\matrix\matrix
 DItemRevisionGUID=
 
 [GeneratedDocument22]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\netlists\cadnet\netlist
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\netlists\cadnet\netlist
 DItemRevisionGUID=
 
 [GeneratedDocument23]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\PCIexpress_x4_full.REP
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\PCIexpress_x4_full.REP
 DItemRevisionGUID=
 
 [GeneratedDocument24]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\Pick Place for PCIexpress_x4_full.csv
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\Pick Place for PCIexpress_x4_full.csv
 DItemRevisionGUID=
 
 [GeneratedDocument25]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\profile
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\profile
 DItemRevisionGUID=
 
 [GeneratedDocument26]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\stephdr
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\stephdr
 DItemRevisionGUID=
 
 [GeneratedDocument27]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\drill_non-plated_b.cu-f.cu\tools
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\drill_non-plated_b.cu-f.cu\tools
 DItemRevisionGUID=
 
 [GeneratedDocument28]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\drill_plated_b.cu-f.cu\tools
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\drill_plated_b.cu-f.cu\tools
 DItemRevisionGUID=
 
 [GeneratedDocument29]
-DocumentPath=..\..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\rout\tools
+DocumentPath=..\..\..\..\..\..\ProgramData\Altium\Altium Designer {274CF588-CD3A-4EC8-BA60-D37B49E9925C}\Extensions\EMIStream\Data\odb\steps\pcb\layers\rout\tools
 DItemRevisionGUID=
 
 [Configuration1]
@@ -1224,34 +1207,52 @@ PartTypes=0
 
 [NetInfos]
 Net1=NetName=+3.3V_OUT|NetColor=$006E6EFF
-Net2=NetName=+5V_OUT|NetColor=$006E6EFF
-Net3=NetName=ad0|NetColor=clYellow
-Net4=NetName=CAN_N|NetColor=clYellow
-Net5=NetName=CAN_P|NetColor=clYellow
-Net6=NetName=cs|NetColor=clYellow
-Net7=NetName=FB|NetColor=$007B0030
-Net8=NetName=GND|NetColor=$007B0030
-Net9=NetName=int1|NetColor=clYellow
-Net10=NetName=NC|NetColor=clYellow
-Net11=NetName=NetC?_2|NetColor=$006E6EFF
-Net12=NetName=NetC14_2|NetColor=$007B0030
-Net13=NetName=NetC18_2|NetColor=$007B0030
-Net14=NetName=NetC5_1|NetColor=$006E6EFF
-Net15=NetName=NetC5_2|NetColor=$006E6EFF
-Net16=NetName=NetC6_2|NetColor=$006E6EFF
-Net17=NetName=NetDD2_9|NetColor=$007B0030
-Net18=NetName=NetFU?_1|NetColor=$006E6EFF
-Net19=NetName=NetFU?_2|NetColor=$006E6EFF
-Net20=NetName=NetHL1_1|NetColor=$006E6EFF
-Net21=NetName=NetHL2_1|NetColor=$007B0030
-Net22=NetName=NetR9_1|NetColor=$007B0030
-Net23=NetName=NetVT2_2|NetColor=$006E6EFF
-Net24=NetName=RST|NetColor=$006E6EFF
-Net25=NetName=RX|NetColor=clYellow
-Net26=NetName=scl|NetColor=clYellow
-Net27=NetName=sda|NetColor=clYellow
-Net28=NetName=SWCLK|NetColor=clYellow
-Net29=NetName=SWDIO|NetColor=clYellow
-Net30=NetName=TX|NetColor=clYellow
-Net31=NetName=VCC_LMR|NetColor=$006E6EFF
+Net2=NetName=+3.3V_RAW|NetColor=$004040E0
+Net3=NetName=+3.3V_SENS|NetColor=$003399FF
+Net4=NetName=+3V3|NetColor=$006E6EFF
+Net5=NetName=+5V_OUT|NetColor=$006E6EFF
+Net6=NetName=ad0|NetColor=clYellow
+Net7=NetName=CAN_N|NetColor=clYellow
+Net8=NetName=CAN_P|NetColor=clYellow
+Net9=NetName=cs|NetColor=clYellow
+Net10=NetName=cs2|NetColor=clYellow
+Net11=NetName=FB|NetColor=$00FF6E6E
+Net12=NetName=GND|NetColor=$00FF6E6E
+Net13=NetName=int1|NetColor=clYellow
+Net14=NetName=int1_1|NetColor=$00FF6EFF
+Net15=NetName=int1_2|NetColor=$00FF6EFF
+Net16=NetName=mag_int|NetColor=$0066CC00
+Net17=NetName=mag_scl|NetColor=$0066CC00
+Net18=NetName=mag_sda|NetColor=$0066CC00
+Net19=NetName=NC|NetColor=clYellow
+Net20=NetName=NetC?_2|NetColor=$006E6EFF
+Net21=NetName=NetC13_2|NetColor=$00FF6E6E
+Net22=NetName=NetC14_2|NetColor=$007B0030
+Net23=NetName=NetC17_2|NetColor=$00FF6E6E
+Net24=NetName=NetC18_2|NetColor=$007B0030
+Net25=NetName=NetC29_2|NetColor=$0066CC00
+Net26=NetName=NetC5_1|NetColor=$006E6EFF
+Net27=NetName=NetC5_2|NetColor=$006E6EFF
+Net28=NetName=NetC6_2|NetColor=$006E6EFF
+Net29=NetName=NetDD2_29|NetColor=clYellow
+Net30=NetName=NetDD2_9|NetColor=$007B0030
+Net31=NetName=NetF1_2|NetColor=$006E6EFF
+Net32=NetName=NetFU?_1|NetColor=$006E6EFF
+Net33=NetName=NetFU?_2|NetColor=$006E6EFF
+Net34=NetName=NetHL1_1|NetColor=$006E6EFF
+Net35=NetName=NetHL2_1|NetColor=$00FF6E6E
+Net36=NetName=NetR2_2|NetColor=$00FF6E6E
+Net37=NetName=NetR9_1|NetColor=$007B0030
+Net38=NetName=NetVT2_2|NetColor=$006E6EFF
+Net39=NetName=NetVT2_5|NetColor=$006E6EFF
+Net40=NetName=RST|NetColor=$006E6EFF
+Net41=NetName=RX|NetColor=clYellow
+Net42=NetName=scl|NetColor=clYellow
+Net43=NetName=sda|NetColor=clYellow
+Net44=NetName=SWCLK|NetColor=$00FFE500
+Net45=NetName=SWDIO|NetColor=$00FFE500
+Net46=NetName=TX|NetColor=clYellow
+Net47=NetName=UART2_RX|NetColor=$006EFF6E
+Net48=NetName=UART2_TX|NetColor=$006EFF6E
+Net49=NetName=VCC_LMR|NetColor=$006E6EFF
 
